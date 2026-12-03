@@ -56,6 +56,22 @@ If Studio needs to enable a display format such as 16:10 or ultrawide for the fi
 
 **F11 renders** use the resolution set in Screenshot Manager. For example, a 3840×2160 render uses the full 4K frame even when Studio shows black bars on your monitor. The bars return to the Studio view after capture.
 
+## Background Loading
+
+You can now start Studio or open a heavy scene, switch to another app, and let the load finish in the background. **Once loading is complete, Studio automatically pauses if you’re still away.** It resumes as soon as you return to its window.
+
+In **Pandarinka Toolkit**, open the gear in the top-left corner and find **Background loading** below **Exclusive fullscreen**.
+
+- **Run Studio in the background during startup** — lets Studio finish opening in the background.
+- **Run Studio in the background while loading a scene** — lets Studio finish loading the scene and restoring its contents in the background.
+
+Both options are off by default and can be enabled independently. With both options off, Toolkit leaves the setting to Graphics Settings.
+
+<div class="guide-warning-large">
+  <strong>Incompatible with Freelancer’s Autoloader 2.0.0</strong>
+  <p>Autoloader also controls background activity, but it can prevent Studio from pausing after loading. Disable it to use Toolkit’s background loading controls.</p>
+</div>
+
 ## Default Shortcuts
 
 ```text

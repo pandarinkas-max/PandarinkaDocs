@@ -66,6 +66,10 @@ Find the mirror switches at the bottom of **Point options**, or right-click **Sh
 
 Enable Toolkit's [**Joint Follow**](joint-follow.md) if you also want elbows and knees to follow along when you move wrists and ankles.
 
+### Copy poses with HS2PE
+
+With **RigFlow** active on the selected character, open the **IK** menu in **HS2PE**. Use the **Copy L.** or **Copy R.** buttons to mirror an arm or leg onto the opposite side. The hand buttons mirror the finger pose. **Swap Pose** mirrors the full RigFlow pose, including both hands. These actions support Studio’s **Undo** and **Redo**.
+
 ## Fix Built-in Joint Correction Glitches
 
 If a shoulder, hip, arm, or leg suddenly twists or changes shape at certain angles, enable **Fix default joint correction glitches** under **Characters > RigFlow**. It stabilizes the game's built-in joint shape correction while keeping that correction active.

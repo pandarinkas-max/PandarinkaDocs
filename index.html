@@ -93,9 +93,16 @@
       font-weight: 700;
     }
 
-    .markdown-section li:has(> a.exclusive-fullscreen-link),
+    .markdown-section li:has(> a.exclusive-fullscreen-link) {
+      padding-block-start: 0.65rem;
+    }
+
     .sidebar-nav li:has(> a.exclusive-fullscreen-link) {
       padding-block: 0.65rem;
+    }
+
+    body[data-page="README.md" i] .markdown-section > ul > li:has(> a[href="#/quick-pick"]) {
+      margin-block-start: 1rem;
     }
 
     .markdown-section .quick-pick-purple {
@@ -711,7 +718,7 @@
     onload="window.pandarinkaTrackGoatCounterPage && window.pandarinkaTrackGoatCounterPage()"></script>
   <script>
     (function () {
-      var docsBuild = "20261122-fullscreen-shortcut";
+      var docsBuild = "20261203-background-loading";
       var shouldBustDocsCache = true;
       var nativeOpen = XMLHttpRequest.prototype.open;
 
