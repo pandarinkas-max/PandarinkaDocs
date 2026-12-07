@@ -1,6 +1,6 @@
 # Pandarinka Toolkit
 
-**Latest version: 3.9.8.3**
+**Latest version: 3.9.8.4**
 
 [**Pandarinka Toolkit**](pandarinka-toolkit.md) is the main Studio plugin for Pandarinka tools.
 
@@ -35,7 +35,7 @@ Snow Field Footprint: set in Options
 
 ## Latest Update Highlights
 
-- **[Background Loading](toolkit-options.md#background-loading)** lets Studio finish starting or loading scenes in the background, then pauses it until you return.
+- **[Background Loading](toolkit-options.md#background-loading)** now includes **Always run Studio in the background**, which stays in sync with **Run in background** in Graphics Settings.
 - **[RigFlow](rigflow.md#copy-poses-with-hs2pe)** supports the copy and **Swap Pose** buttons in HS2PE’s IK menu, with Undo and Redo.
 - **[Bake to Mesh](bake-to-mesh.md#saving-and-sharing-a-scene)** now reuses meshes and textures from installed mods and preserves custom edits in the scene.
 - **[Character Baker](character-baker.md)** turns posed characters into Studio objects for crowds and background shots, with optional FK and IK controls and a way to restore each original character.

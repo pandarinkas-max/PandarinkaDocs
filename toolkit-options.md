@@ -58,14 +58,19 @@ If Studio needs to enable a display format such as 16:10 or ultrawide for the fi
 
 ## Background Loading
 
-You can now start Studio or open a heavy scene, switch to another app, and let the load finish in the background. **Once loading is complete, Studio automatically pauses if you’re still away.** It resumes as soon as you return to its window.
+You can start Studio or open a heavy scene, switch to another app, and let the load finish in the background. **Once loading is complete, Studio pauses if you’re still away and Always run Studio in the background is off.** It resumes as soon as you return to its window.
 
 In **Pandarinka Toolkit**, open the gear in the top-left corner and find **Background loading** below **Exclusive fullscreen**.
 
+<div class="guide-image">
+  <img src="assets/images/toolkit-background-loading.png" alt="Toolkit Options with the Always run Studio in the background checkbox highlighted by a blue arrow" width="958" height="785" loading="lazy">
+</div>
+
 - **Run Studio in the background during startup** — lets Studio finish opening in the background.
 - **Run Studio in the background while loading a scene** — lets Studio finish loading the scene and restoring its contents in the background.
+- **Always run Studio in the background** — keeps Studio active whenever its window is minimized or unfocused, including after loading finishes.
 
-Both options are off by default and can be enabled independently. With both options off, Toolkit leaves the setting to Graphics Settings.
+The two loading options are off by default and can be enabled independently. If **Graphics Settings** is installed, the third checkbox and its **Run in background** setting stay in sync. When the third checkbox is on, Studio skips the automatic pause after loading.
 
 <div class="guide-warning-large">
   <strong>Incompatible with Freelancer’s Autoloader 2.0.0</strong>
