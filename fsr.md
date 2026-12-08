@@ -5,13 +5,13 @@
 **FSR 3 in Graphics** upscales frames from a lower render resolution. **Studio FrameGen** uses FSR 3.1 to generate intermediate frames. Both can be used together.
 
 <div class="video-preview">
-  <video controls playsinline preload="metadata" poster="assets/images/fsr-3-1-comparison-6s.jpg" width="1280" height="720" aria-label="Room flythrough with FSR 3.1 frame generation off and on">
-    <source src="assets/videos/fsr-3-1-comparison-6s.mp4" type="video/mp4">
-    <a href="assets/videos/fsr-3-1-comparison-6s.mp4">Open the room flythrough</a>
+  <video controls playsinline preload="metadata" poster="assets/images/fsr-3-1-comparison-4s.jpg" width="1280" height="720" aria-label="Room flythrough with FSR 3.1 frame generation off and on">
+    <source src="assets/videos/fsr-3-1-comparison-4s.mp4" type="video/mp4">
+    <a href="assets/videos/fsr-3-1-comparison-4s.mp4">Open the room flythrough</a>
   </video>
 </div>
 
-The same camera movement twice. **0:00–0:03:** FG off, **58 FPS captured**. **0:03–0:06:** FG on, **100 FPS captured**.
+The same camera movement twice. **0:00–0:02:** FG off, **65 FPS captured**. **0:02–0:04:** FG on, **115 FPS captured**.
 
 ## Requirements
 
