@@ -35,6 +35,8 @@
   - [Options](toolkit-options.md)
   - <a class="exclusive-fullscreen-link" href="#/toolkit-options?id=exclusive-fullscreen">Exclusive Fullscreen</a>
 
+- <a class="sidebar-fsr-link" href="#/fsr">FSR 3.1</a>
+
 - Quick Pick
   - [Guide](quick-pick.md)
 
@@ -46,3 +48,5 @@
 
 - Recycle Bin
   - [Guide](recycle-bin.md)
+
+- <a class="sidebar-clothes-link" href="#/clothes">Clothes</a>
